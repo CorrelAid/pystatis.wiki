@@ -4,3 +4,5 @@
 - [Welche Ergebnisse wird es geben?](https://www.zensus2022.de/DE/Ergebnisse/_inhalt.html)
 - [Webservice](https://ergebnisse2011.zensus2022.de/datenbank/online?Menu=Webservice#abreadcrumb)
 - [ZENSUS-Webservices_Einfuehrung (PDF)](https://ergebnisse2011.zensus2022.de/datenbank/misc/ZENSUS-Webservices_Einfuehrung.pdf)
+
+- [Kleinräumige Gliederung, Georeferenzierung und Rasterdarstellung im Zensus (PDF)](https://www.zensus2011.de/SharedDocs/Downloads/DE/Publikationen/Aufsaetze_Archiv/2014_12_BB_Georeferenzierung.pdf?__blob=publicationFile&v=2)
