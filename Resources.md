@@ -1,3 +1,7 @@
+# Generelle Ressourcen
+
+- [Simons Beispiele](https://github.com/sjockers/genesis-api-example/)
+
 # Zensus 2022
 
 - [Zensus Datenbank](https://ergebnisse2011.zensus2022.de/datenbank/online)
